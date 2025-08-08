@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Completa tu Perfil</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="form">
+  <h1 id="title">Completa tu Perfil</h1>
+  <p id="description">Ingrese la información solicitada a continuación</p>
+  <form id ="survey-form" required>
+<label id="name-label">  Nombre completo: <input id="name" type="text" required placeholder="Escribe tu nombre completo"></label>
+<label id="email-label">Correo electrónico: <input id="email" type="email" required placeholder="ejemplo@correo.com"></label>
+<label id="number-label">Edad: <input id="number" type="number" min="18" max="60" required placeholder="Edad"></label>
+<label for="dropdown">País</label>
+<select id="dropdown" required>
+  <option value="" disabled selected>Selecciona</option>
+  <option value="colombia">Colombia</option>
+  <option value="extranjero">Extranjero</option>
+</select>
+
+<fieldset><legend>Género:</legend>
+  <label><input type="radio" name="Genero" value="masculino" checked>Masculino</label>
+ <label><input type="radio" name="Genero" value="femenino">Femenino</label>
+</fieldset>
+<fieldset>
+  <legend>Redes sociales: </legend>
+<label><input type="checkbox" value="facebook">Facebook</label>
+<label><input type="checkbox" value="instagram">Instagram</label>
+</fieldset>
+<textarea placeholder="Comentarios adicionales..."></textarea>
+<label> <input type="submit" id="submit"></label>
+  </form>
+  </div>
+</body>
+</html>
